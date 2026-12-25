@@ -11,7 +11,7 @@ Optimal solutions for every problem in [Striver's A2Z DSA Sheet](https://takeufo
 | 1 | [Arrays — Easy](#arrays--easy) | 14 | 14 / 14 ✅ |
 | 2 | [Arrays — Medium](#arrays--medium) | 14 | 8 / 14 |
 | 3 | Arrays — Hard | 12 | Coming Soon |
-| 4 | Binary Search | 32 | Coming Soon |
+| 4 | [Binary Search](#binary-search) | 32 | 4 / 32 |
 | 5 | Strings | 15 | Coming Soon |
 | 6 | Linked List | 31 | Coming Soon |
 | 7 | Recursion & Backtracking | 25 | Coming Soon |
@@ -71,15 +71,27 @@ Optimal solutions for every problem in [Striver's A2Z DSA Sheet](https://takeufo
 
 ---
 
+## Binary Search
+
+| # | Solved problem | Platform |
+|---|----------------|----------|
+| 1 | [Binary Search](https://leetcode.com/problems/binary-search/description/) | LeetCode |
+| 2 | [Lower Bound](https://www.codechef.com/practice/course/binary-search/INTBINS01/problems/LOWERBOUND1) | CodeChef |
+| 3 | [Upper Bound](https://www.codechef.com/practice/course/binary-search/INTBINS01/problems/UPPERBOUND1) | CodeChef |
+| 4 | [Floor and Ceil](https://www.codechef.com/practice/course/binary-search/INTBINS01/problems/FLOORCEIL) | CodeChef |
+
+---
+
 ## 📁 Folder Structure
 
 ```
 Striver-A2Z-DSA-sheet/
 ├── README.md
 ├── .gitignore
-└── Arrays/
-    ├── easy/    (14 problems ✅)
-    └── medium/  (8 / 14 solved)
+├── Arrays/
+│   ├── easy/    (14 problems ✅)
+│   └── medium/  (8 / 14 solved)
+└── Bs/          (binary search practice)
 ```
 
 ## 🔗 Resources
